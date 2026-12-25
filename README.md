@@ -6,9 +6,9 @@
 
 One text message from a delivery driver who cannot find your building,
 written the way it actually lands on your phone while the food gets cold:
-polite, specific, and quietly desperate — at the pharmacy gate the guard
-says this is Block 14A, the pin says 14, he is on the red bike, and he
-asks the one question that matters: which entrance?
+polite, specific, and quietly desperate — he has circled twice, the pin
+says Block 14, the guard at the pharmacy gate says only 14A, and he
+pleads for a reply before the food goes cold.
 
 `main.py` (Python 3, standard library only) writes the single line to
 `/output/entry.txt` (UTF-8, one line, within the 1–160 character limit).
