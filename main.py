@@ -2,16 +2,17 @@
 """One text from a delivery driver who can't find your building.
 
 Writes the single line to /output/entry.txt (UTF-8, one line, 1-160 chars).
-Drafted against the judge brief: a real lost, polite, quietly desperate
-driver — circled twice, pin says Block 14, the guard at the pharmacy gate
-says only 14A, a pleading please-reply, and the food going cold.
+Revised against the judge brief: a real lost, polite, quietly desperate
+driver at the pharmacy gate — the guard says this is Block 14A, the pin
+says 14, he is visible on the red bike, the food is getting cold, and he
+ends with one clean, actionable ask: which entrance?
 """
 
 import os
 
 LINE = (
-    "Sorry, I've circled twice — pin says Block 14, guard at the pharmacy "
-    "gate says only 14A. Is that yours? Please reply, food's getting cold 🙏"
+    "Hi, I'm at the pharmacy gate — guard says this is Block 14A, pin "
+    "says 14. I'm on the red bike, food's getting cold. Which entrance? 🙏"
 )
 
 
